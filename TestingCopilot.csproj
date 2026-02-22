@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  
+   <!-- Admin UI client module: React components compiled by webpack into Client/dist/ -->
+  <PropertyGroup Condition="'$(SeparatedAdmin)' == 'false'">
+    <AdminOrgName>dancinggoat</AdminOrgName>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(SeparatedAdmin)' == 'false'">
+    <AdminClientPath Include="Client\dist\**">
+      <ProjectName>admin</ProjectName>
+    </AdminClientPath>
+  </ItemGroup>
+</Project>
