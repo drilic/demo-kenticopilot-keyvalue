@@ -21,12 +21,6 @@ The initial prompt:
 
 No custom design or structural guidance was provided during the first run.
 
-## Disclaimer
-
-This repository is a **demo / proof-of-concept**.
-
-It is not production-hardened and exists to showcase the capabilities of agent-assisted development with KentiCopilot.
-
 ## Instructions
 
 This repository contains only the **modified files generated or adjusted by the agent**.
@@ -46,3 +40,9 @@ Navigate to the `Client` folder and run:
 npm install
 npm run build
 ```
+
+## Disclaimer
+
+This repository is a **demo / proof-of-concept**.
+
+It is not production-hardened and exists to showcase the capabilities of agent-assisted development with KentiCopilot.
